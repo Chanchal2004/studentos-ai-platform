@@ -6,6 +6,22 @@
 
 Helping students discover opportunities, optimize resumes, prepare for interviews, and manage their placement journey with AI.
 
+
+---
+
+## 🌐 Live Demo
+
+### 🚀 Frontend
+**Live Website:** https://studentos-ai-platform-gules.vercel.app
+
+### ⚡ Backend API
+**API Base URL:** https://studentos-ai-platform-z729.onrender.com
+
+### 📚 API Documentation (Swagger)
+**API Docs:** https://studentos-ai-platform-z729.onrender.com/docs
+
+---
+
 ![React](https://img.shields.io/badge/React-18-blue?logo=react)
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi)
 ![Python](https://img.shields.io/badge/Python-3.10-yellow?logo=python)
