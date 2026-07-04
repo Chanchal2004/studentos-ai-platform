@@ -10,6 +10,7 @@ Helping students discover opportunities, optimize resumes, prepare for interview
 ---
 
 ## 🌐 Live Demo
+https://drive.google.com/file/d/1FiDy7_vQc0Z1Bu2100LyjHMJhJuY4loQ/view?usp=sharing
 
 ### 🚀 Frontend
 **Live Website:** https://studentos-ai-platform-gules.vercel.app
